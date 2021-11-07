@@ -1,13 +1,13 @@
-## #Shared
-### BodyLocations API
+## BodyLocationsAPI
+### Shared
 - [Instructions]()
   
-## #Server
-### Distribution API
+## DistributionAPI
+### Server
 - [Instructions]()
   
-## #Client
-### ItemTooltip API
+## ItemTooltipAPI
+### Client
 - [Instructions]()
   
   
