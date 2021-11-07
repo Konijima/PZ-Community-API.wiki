@@ -1,0 +1,1 @@
+![Banner](https://github.com/Konijima/PZ-Community-API/blob/master/banner.png?raw=true)
