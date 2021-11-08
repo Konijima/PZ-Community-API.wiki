@@ -4,10 +4,10 @@ ___
 ## > DistributionAPI
 - [Server]()
 ___
-## > ItemTooltipAPI
+## > IsoRangeScanAPI
 - [Client]()
 ___
-## > IsoRangeScanAPI
+## > ItemTooltipAPI
 - [Client]()
 ___
 ## > LightAPI
