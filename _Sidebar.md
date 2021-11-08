@@ -1,19 +1,23 @@
 ## > BodyLocationsAPI
-### Shared
-- [Instructions]()
+- [Shared]()
 ___
 ## > DistributionAPI
-### Server
-- [Instructions]()
+- [Server]()
 ___
 ## > ItemTooltipAPI
-### Client
-- [Instructions]()
+- [Client]()
+___
+## > IsoRangeScanAPI
+- [Client]()
+___
+## > LightAPI
+- [Client]()
 ___
 ## > SpawnerAPI
-### Client
-- [Instructions]()
-### Server
-- [Instructions]()
+- [Client]()
+- [Server]()
+___
+## > WorldSoundAPI
+- [Client]()
   
   
