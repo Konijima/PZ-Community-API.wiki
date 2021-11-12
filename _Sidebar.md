@@ -11,7 +11,7 @@
 - [Download Scenario Template]()
 - [Create a scenario](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario)
 - [Create a map](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-map)
-- [Create items]()
+- [Create items](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-items)
 - [Create clothing]()
 - [CommunityAPI in your mod]()
 
