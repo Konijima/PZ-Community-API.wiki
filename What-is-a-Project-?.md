@@ -13,4 +13,9 @@ In the next step we will learn how to automate the project so that issues and PR
 
 1) Go to [Projects Tab](https://github.com/Konijima/PZ-Community-API/projects)  
 2) Click on `New project`
-3) 
+3) Enter the name of your API/feature in the title field
+4) Optionally enter a description to your new project
+5) Select the template named `Automated kanban`
+6) Click `Create project`
+
+We now have a new project available to select when creating Issues and Pull request!
