@@ -6,7 +6,8 @@ For better visualization and prioritization of work, you can create as many proj
 # Why using a project ?
 
 **When creating a new API or feature for CommunityAPI we want to keep track of the status of all issues and pull requests related to a specific project.**  
-By creating a project per API/feature it allow to associate an issue and pull request to a project.  
+By creating a project per API/feature it allows anyone to associate an issue and pull request to a project and a more global view of the progress of this project.  
+
 In the next step we will learn how to automate the project so that issues and PR are automatically moved from `To do` to `In progress` to `Done`.  
 
 # How to setup a new project
