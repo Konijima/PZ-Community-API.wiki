@@ -1,10 +1,10 @@
 # How to use Github
 
-- [Branches]()
-- [Issues]()
-- [Pull requests]()
-- [Projects]()
-- [Contributing]()
+- [Branches](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Branch-%3F)
+- [Issues](https://github.com/Konijima/PZ-Community-API/wiki/What-is-an-Issue-%3F)
+- [Pull requests](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Pull-request-%3F)
+- [Projects](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Project-%3F)
+- [Contributing](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F)
 
 # How to create a mod
 - [Download Mod Template]()
