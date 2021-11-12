@@ -7,7 +7,7 @@
 - [Contributing](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F)
 
 # How to create a mod
-- [Best practices]()
+- [Modding best practices]()
 - [Setting up a git repo](https://github.com/Konijima/PZ-Community-API/wiki/Setting-up-a-git-repo)
 - [Download Mod Template]()
 - [Download Scenario Template]()
