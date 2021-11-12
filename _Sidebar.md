@@ -15,6 +15,7 @@
 - [Create a map](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-map)
 - [Create items](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-items)
 - [Create clothing](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing)
+- [Create IsoObjects](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing)
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
 - [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop)
 
