@@ -16,7 +16,6 @@
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
 
 # How to create an API
-- [API Structure]()
-- [API Template](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
+- [API Structure](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
 - [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/master/CodingConvention.md)
-- [Finishing a new API]()
+- [Finishing your new API]()
