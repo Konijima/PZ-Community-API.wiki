@@ -38,5 +38,5 @@ _(Only available if you are assigned as a reviewer)_
 
 # What to do in case of conflict ?
 
-Sometime when merging a Pull request a conflict can happen, this mean that an other Pull request modified one or more of the same files.  
+Sometime when merging a Pull request a conflict can happen, this mean that a more recent merge modified one or more of the same files.  
 Clicking on resolve conflict will let you fix any conflict, if you are unsure what to do request help from a team member.
