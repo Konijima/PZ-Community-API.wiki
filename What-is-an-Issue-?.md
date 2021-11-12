@@ -10,6 +10,7 @@ Most software projects have a bug tracker of some kind. GitHub's tracker is call
 - You found a bug
 - You want to propose new feature
 - You want to propose enhancement to an existing feature
+- You found incorrect information in documentations
 
 # How to close an Issue ?
 
