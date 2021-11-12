@@ -6,7 +6,7 @@ You always create a branch from an existing branch. In **CommunityAPI**, you mig
 
 Visit [How to Contribute ?](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F) to learn how to use the branches.
 
-# The branches
+# Our branches
 
 ### Main Branches:
 - `master`  = Stable released version.
