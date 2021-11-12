@@ -18,6 +18,10 @@
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
 - [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop)
 
+# Media Tutorials
+- [3D Models for PZ]()
+- [Animations for PZ]()
+
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/dev/TemplateAPI.lua.md)
 - [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/dev/CodingConvention.md)
