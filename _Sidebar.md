@@ -7,6 +7,8 @@
 - [Contributing](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F)
 
 # How to create a mod
+- [Best practices]()
+- [Setting up a git repo]()
 - [Download Mod Template]()
 - [Download Scenario Template]()
 - [Create a scenario](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario)
@@ -14,6 +16,7 @@
 - [Create items](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-items)
 - [Create clothing](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing)
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
+- [Automated release on Workshop]()
 
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
