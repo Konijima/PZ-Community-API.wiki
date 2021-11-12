@@ -4,6 +4,8 @@
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.  
 You always create a branch from an existing branch. In **CommunityAPI**, you might create a new branch from the `dev` branch.  
 
+Visit [How to Contribute ?](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F) to learn how to use the branches.
+
 # The branches
 
 ### Main Branches:
