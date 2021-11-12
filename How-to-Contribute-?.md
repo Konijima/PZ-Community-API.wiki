@@ -8,7 +8,7 @@ There is two way of contributing to this project.
 # Steps
 
 1) Clone the repository on your local machine
-2) Set the branch `dev` as active branch and Fetch latest changes
+2) Set the `dev`branch as your active branch and Fetch latest changes
 3) Make the changes that you want on your local machine
 4) When you are ready to commit and push your changes create a new branch from `dev` branch  
 _If asked to move your changes into your new branch, accept otherwise your changes will be stashed and fortunately recoverable_
