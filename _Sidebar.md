@@ -7,8 +7,8 @@
 - [Contributing]()
 
 # How to create a mod
-- [Mod Template]()
-- [Scenario Template]()
+- [Download Mod Template]()
+- [Download Scenario Template]()
 - [Creating a scenario]()
 - [Creating a map]()
 - [Creating items]()
@@ -18,3 +18,4 @@
 # How to create an API
 - [API Template](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
 - [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/master/CodingConvention.md)
+- [Finishing a new API]()
