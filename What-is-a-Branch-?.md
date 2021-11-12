@@ -47,7 +47,7 @@ You may name it `<api_name/feature_name>-update` or `<api_name/feature_name>-fix
 **Those keywords are reserved for specific branches.**  
 You cannot use `dev`, `release` or `hotfix` in the naming of your branch for common development.  
 
-# What happen to my branch after a Pull request merge my changes in the `dev` branch ?
+# What happen to my branch after my Pull request is merged ?
 
 Your branch will be automatically deleted from the remote repository, as the changes have been integrated.  
 On your local machine the branch will remain, if you do not have new commits in that branch you can delete it safely to keep it clean.  
