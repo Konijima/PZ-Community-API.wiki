@@ -22,3 +22,7 @@ _(On the web version and in Github Desktop app)_
 7) Click `Create Pull request`
 
 # How to review a Pull request ?
+
+# Who and How to merge a validated Pull request ?
+
+# What to do in case of conflict ?
