@@ -9,7 +9,7 @@
 # How to create a mod
 - [Download Mod Template]()
 - [Download Scenario Template]()
-- [Create a scenario]()
+- [Create a scenario](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario)
 - [Create a map]()
 - [Create items]()
 - [Create clothing]()
