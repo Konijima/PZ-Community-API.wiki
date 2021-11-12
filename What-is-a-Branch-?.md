@@ -29,3 +29,19 @@ Must **merge back into**: `dev` & `master`
 May **branch off from**: `master`  
 Must **merge back into**: `dev` & `master`
   
+
+# How do I name my branch ?
+
+**If your changes only update Documentations:**  
+You may name it `<api_name/feature_name>-doc-update`  
+
+**If your changes is a new api/feature:**  
+You may name it `<api_name/feature_name>-new`  
+
+**If you changes are modification of an existing feature:**  
+You may name it `<api_name/feature_name>-update` or `<api_name/feature_name>-fix`  
+
+# What keyword I cannot use for my branch name ?
+
+**Those keywords are reserved for specific branches.**  
+You cannot use `dev`, `release` or `hotfix` in the naming of your branch for common development.  
