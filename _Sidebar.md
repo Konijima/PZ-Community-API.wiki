@@ -16,7 +16,7 @@
 - [Create items](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-items)
 - [Create clothing](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing)
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
-- [Automated release on Workshop]()
+- [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop)
 
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
