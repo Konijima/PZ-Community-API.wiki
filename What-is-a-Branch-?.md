@@ -29,6 +29,7 @@ Must **merge back into**: `dev` & `master`
 May **branch off from**: `master`  
 Must **merge back into**: `dev` & `master`
   
+![Git Flow](https://zepel.io/blog/content/images/2020/05/GitFlow-git-workflow-2.png)
 
 # How do I name my branch ?
 
