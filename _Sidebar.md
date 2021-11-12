@@ -8,6 +8,8 @@
 
 # How to create a mod
 - [Mod Template]()
+- [CommunityAPI in your mod]()
 
 # How to create an API
-- [API Template]()
+- [API Template](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
+- [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/master/CodingConvention.md)
