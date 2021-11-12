@@ -20,7 +20,8 @@ Most software projects have a bug tracker of some kind. GitHub's tracker is call
 
 # How to properly close a Fixed Issue ?
 
-To properly close a bug issue that has been fixed you must add the issue number in the comment of the commit fixing the issue.
+**To properly close a bug issue that has been fixed:**  
+You must add the issue number in the comment of the commit fixing the issue.
 
 ## Example: 
 Commit Title: `Fixed bug related to unresponsive menu`  
