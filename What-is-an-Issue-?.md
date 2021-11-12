@@ -12,3 +12,16 @@ Most software projects have a bug tracker of some kind. GitHub's tracker is call
 - You want to propose enhancement to an existing feature
 
 # How to close an Issue ?
+
+**You can close an Issue for the following reason:**
+- You fixed the issue
+- The issue is not caused by the project
+- The team decided to not add a feature request
+
+# How to properly close a Fixed Issue ?
+
+To properly close a bug issue that has been fixed you must add the issue number in the comment of the commit fixing the issue.
+
+## Example: 
+Commit Title: `Fixed bug related to unresponsive menu`  
+Commit Description: `Fixed issue #30`  
