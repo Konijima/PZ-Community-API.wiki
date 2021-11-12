@@ -18,4 +18,4 @@ In the next step we will learn how to automate the project so that issues and PR
 5) Select the template named `Automated kanban`
 6) Click `Create project`
 
-We now have a new project available to select when creating Issues and Pull request!
+We now have a new project available to select when creating [Issues](https://github.com/Konijima/PZ-Community-API/wiki/What-is-an-Issue-%3F) and [Pull request](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Pull-request-%3F)!
