@@ -39,7 +39,7 @@ You may name it `<api_name/feature_name>-doc-update`
 **If your changes is a new api/feature:**  
 You may name it `<api_name/feature_name>-new`  
 
-**If your changes are modification of an existing feature:**  
+**If your changes modify or fix an existing feature:**  
 You may name it `<api_name/feature_name>-update` or `<api_name/feature_name>-fix`  
 
 # What keyword I cannot use for my branch name ?
