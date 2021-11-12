@@ -8,7 +8,7 @@
 
 # How to create a mod
 - [Best practices]()
-- [Setting up a git repo]()
+- [Setting up a git repo](https://github.com/Konijima/PZ-Community-API/wiki/Setting-up-a-git-repo)
 - [Download Mod Template]()
 - [Download Scenario Template]()
 - [Create a scenario](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario)
