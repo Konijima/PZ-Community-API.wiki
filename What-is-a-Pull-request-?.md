@@ -23,9 +23,20 @@ _(On the web version and in Github Desktop app)_
 
 # How to review a Pull request ?
 
+1) Open the Pull request page and check the commit(s) and conversation history
+2) Check the code to be added and make sure it follow the [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/dev/CodingConvention.md)  
+3) Set the branch as active on your local machine
+4) Test the new feature in your game
+5) Click on `Add your review` on the top of the Pull request page  
+_(Only available if you are assigned as a reviewer)_
 
 # Who and how to merge a reviewed Pull request ?
 
+1) The `assignee` should be the developer and/or the contributor of the feature
+2) The `assignee(s)` should/must also review the changes
+3) When everything is alright the `assignee` will create a merge into the appropriate branch `dev`, `release-*`
 
 # What to do in case of conflict ?
 
+Sometime when merging a Pull request a conflict can happen, this mean that an other Pull request modified one or more of the same files.  
+Clicking on resolve conflict will let you fix any conflict, if you are unsure what to do request help from a team member.
