@@ -17,7 +17,7 @@ Assigning an issue to a project will add a card in `To do` of the project for ea
 # How to close an Issue ?
 
 **You can close an Issue for the following reason:**
-- You fixed the issue
+- You completed or fixed the request/issue
 - The issue is not caused by the project
 - The team decided to not add a feature request
 
