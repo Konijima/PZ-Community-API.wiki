@@ -23,6 +23,6 @@ _(On the web version and in Github Desktop app)_
 
 # How to review a Pull request ?
 
-# Who and How to merge a validated Pull request ?
+# Who and how to merge a reviewed Pull request ?
 
 # What to do in case of conflict ?
