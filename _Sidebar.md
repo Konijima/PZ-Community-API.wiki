@@ -11,15 +11,15 @@
 # How to create a mod
 - [Mod best practices](https://github.com/Konijima/PZ-Community-API/wiki/Mod-best-practices) _(Unavailable)_
 - [Setting up a git repo](https://github.com/Konijima/PZ-Community-API/wiki/Setting-up-a-git-repo) _(Unavailable)_
-- [Download Mod Template]() _(Unavailable)_
-- [Download Scenario Template]() _(Unavailable)_
-- [Create a scenario](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario) _(Unavailable)_
-- [Create a map](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-map) _(Unavailable)_
+- [Mod Template]() _(Unavailable)_
+- [Scenario Template]() _(Unavailable)_
+- [Create scenarios](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-scenario) _(Unavailable)_
+- [Create maps](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-a-map) _(Unavailable)_
 - [Create items](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-items) _(Unavailable)_
-- [Create clothing](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing) _(Unavailable)_
+- [Create clothings](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-clothing) _(Unavailable)_
 - [Create IsoObjects](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Create-IsoObjects) _(Unavailable)_
-- [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod) _(Unavailable)_
-- [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop) _(Unavailable)_
+- [Use CommunityAPI](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod) _(Unavailable)_
+- [Automated Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop) _(Unavailable)_
 
 ***
 
