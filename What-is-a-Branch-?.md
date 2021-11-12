@@ -51,4 +51,4 @@ You cannot use `dev`, `release` or `hotfix` in the naming of your branch for com
 
 Your branch will automatically be deleted from the remote repository, as the changes have been integrated.  
 If the remote branch is deleted and you didn't finish _(Still have commits)_ on your local machine, you will be able to re-publish it and make a new Pull request.  
-After a Pull request is merged and deleted from the remote, on your local machine the branch will remain, if you do not have new commits in that branch you can delete it safely to keep it clean.   
+After a Pull request is merged and the branch deleted from the remote, on your local machine the branch will remain, if you do not have new commits in that branch you can delete it safely to keep it clean.   
