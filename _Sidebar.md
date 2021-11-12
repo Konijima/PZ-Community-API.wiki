@@ -20,7 +20,7 @@
 - [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop)
 
 # Media Tutorials
-- [3D Models for PZ]()
+- [3D Models for PZ](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-3D-Models-for-PZ)
 - [Animations for PZ]()
 
 # How to create an API
