@@ -1,6 +1,7 @@
 # Description
 
 There is two way of contributing to this project.  
+
 **Team member** can directly contribute in the main repository.  
 **External contributor** can fork the repository and create Pull request.  
 
