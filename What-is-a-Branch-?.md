@@ -9,7 +9,7 @@ Visit [How to Contribute ?](https://github.com/Konijima/PZ-Community-API/wiki/Ho
 # Our branches
 
 ### Main Branches:
-- `master`  = Stable released version.
+- `master`  = Stable released version _(Live version on Steam Workshop)_.
 - `dev` = Development version.
   
 ### Temporary Branches:
