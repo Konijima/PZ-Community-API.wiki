@@ -27,6 +27,8 @@
 - [3D Models for PZ](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-3D-Models-for-PZ)
 - [Animations for PZ](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Animations-for-PZ)
 
+***
+
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/dev/TemplateAPI.lua.md)
 - [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/dev/CodingConvention.md)
