@@ -8,6 +8,11 @@
 
 # How to create a mod
 - [Mod Template]()
+- [Scenario Template]()
+- [Creating a scenario]()
+- [Creating a map]()
+- [Creating items]()
+- [Creating clothing]()
 - [CommunityAPI in your mod]()
 
 # How to create an API
