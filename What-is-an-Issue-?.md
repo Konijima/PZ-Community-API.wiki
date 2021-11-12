@@ -6,5 +6,9 @@ Most software projects have a bug tracker of some kind. GitHub's tracker is call
 
 # Why open an Issue ?
 
+**You can open an issue for the following reasons:**
+- You found a bug
+- You want to propose new feature
+- You want to propose enhancement to an existing feature
 
 # How to close an Issue ?
