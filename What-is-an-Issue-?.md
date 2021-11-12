@@ -6,6 +6,8 @@ Most software projects have a bug tracker of some kind. GitHub's tracker is call
 
 # Why open an Issue ?
 
+Assigning an issue to a project will add a card in `To do` of the project for easier tracking.
+
 **You can open an issue for the following reasons:**
 - You found a bug
 - You want to propose new feature
