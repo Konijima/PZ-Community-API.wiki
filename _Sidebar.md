@@ -6,6 +6,8 @@
 - [Projects](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Project-%3F)
 - [Contributing](https://github.com/Konijima/PZ-Community-API/wiki/How-to-Contribute-%3F)
 
+***
+
 # How to create a mod
 - [Mod best practices](https://github.com/Konijima/PZ-Community-API/wiki/Mod-best-practices)
 - [Setting up a git repo](https://github.com/Konijima/PZ-Community-API/wiki/Setting-up-a-git-repo)
@@ -19,9 +21,11 @@
 - [CommunityAPI in your mod](https://github.com/Konijima/PZ-Community-API/wiki/CommunityAPI-in-your-mod)
 - [Automated release on Workshop](https://github.com/Konijima/PZ-Community-API/wiki/Automated-release-on-Workshop)
 
+***
+
 # Media Tutorials
 - [3D Models for PZ](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-3D-Models-for-PZ)
-- [Animations for PZ]()
+- [Animations for PZ](https://github.com/Konijima/PZ-Community-API/wiki/Tutorial:-Animations-for-PZ)
 
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/dev/TemplateAPI.lua.md)
