@@ -18,4 +18,4 @@
 # How to create an API
 - [API Structure](https://github.com/Konijima/PZ-Community-API/blob/master/TemplateAPI.lua.md)
 - [Coding Convention](https://github.com/Konijima/PZ-Community-API/blob/master/CodingConvention.md)
-- [Finishing your new API]()
+- [Finishing your new API](https://github.com/Konijima/PZ-Community-API/wiki/Finishing-your-new-API)
