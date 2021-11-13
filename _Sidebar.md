@@ -8,6 +8,14 @@
 
 ***
 
+# How to use IntelliJ
+
+- [IntelliJ Setup]() _(Unavailable)_
+- [Libraries Setup]() _(Unavailable)_
+- [Emmylua Setup]() _(Unavailable)_
+
+***
+
 # How to create a mod
 - [Mod best practices](https://github.com/Konijima/PZ-Community-API/wiki/Mod-best-practices) _(Unavailable)_
 - [Setting up a git repo](https://github.com/Konijima/PZ-Community-API/wiki/Setting-up-a-git-repo) _(Unavailable)_
