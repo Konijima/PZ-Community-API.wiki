@@ -1,5 +1,6 @@
 # How to use Github
 
+- [Setup]() _(Unavailable)_
 - [Branches](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Branch-%3F)
 - [Issues](https://github.com/Konijima/PZ-Community-API/wiki/What-is-an-Issue-%3F)
 - [Pull requests](https://github.com/Konijima/PZ-Community-API/wiki/What-is-a-Pull-request-%3F)
