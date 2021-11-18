@@ -11,9 +11,7 @@
 
 # How to use IntelliJ
 
-- [IntelliJ Setup]() _(Unavailable)_
-- [Libraries Setup]() _(Unavailable)_
-- [Emmylua Setup]() _(Unavailable)_
+- [Setup Tutorial](https://github.com/Konijima/PZ-Libraries/tree/Tutorial)
 
 ***
 
